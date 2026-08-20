@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SUJANA | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#Home" class="logo">SP.</a>
+
+            <div class="nav-links">
+                <a href="#Home">Home</a>
+                <a href="#About">About</a>
+                <a href="#Education">Education</a>
+                <a href="#Skills">Skills</a>
+                <a href="#Projects">Projects</a>
+                <a href="#Contact">Contact</a>
+            </div>
+
+            <button id="themeButton">☀</button>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-text">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>
+                Hi, I'm
+                <span>Sujana </span>
+            </h1>
+
+            <h2>Aspiring Engineering Student | Learning web development | AL/ML Enthusiast</h2>
+
+            <p class="intro">
+              A passionate Information science student with a strong foundation in c/c++ , python ,Bsics of HTML,CSS,Javascript ,dedicated to crafting innovative solutions that make an impact.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#Projects" class="primary-btn">
+                    View Projects
+                </a>
+
+                <a href="#Contact" class="secondary-btn">
+                    Contact Me
+                </a>
+            </div>
+
+        </div>
+
+
+        <div class="hero-image">
+
+            <div class="image-circle">
+                <img src="profile.jpeg" alt="Profile Image" class="profile-img">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="About" class="section">
+
+        <p class="section-number">01</p>
+
+        <h2>About Me</h2>
+
+        <div class="about-box">
+
+            <p>
+                Hello! I'm Sujana , a dedicated and innovative Second-year information science student currently pursuing my B.E at Sahyadri College of Engineering and Management.
+               Student passionate about solving real-world problems through technology and programming.Driven by curiosity and a desire to learn, I am constantly exploring new concepts and looking for opportunities to build products,and grow as a software engineer.
+               BEyond the code, I believe in effective communication,strong leadership and collaborative teamwork.
+            </p>
+            </p>
+
+            <p>
+                I am currently developing my skills in HTML, CSS,
+                JavaScript, C programming, Git and GitHub.
+            </p>
+
+            <button onclick="showMessage()" class="small-btn">
+                Know More
+            </button>
+
+            <p id="message"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION -->
+    <section id="Education" class="section">
+
+        <p class="section-number">02</p>
+
+        <h2>Education</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <span class="year">2025 - Present</span>
+
+                <h3>Bachelor of Engineering</h3>
+
+                <p>
+                     Information Science and Engineering
+                </p>
+
+                <p>
+                    Sahyadri College of Engineering and Management
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <span class="year">Pre-University</span>
+
+                <h3>PUC</h3>
+
+                <p>
+                    Sharada PU College,Kodialbail,Mangalore
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <span class="year">Secondary School</span>
+
+                <h3>SSLC</h3>
+
+                <p>
+                    sadguru shri nityananda vidyapeeta,kondevoor,uppala-kasargod,kerala
+                    
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="Skills" class="section">
+
+        <p class="section-number">03</p>
+
+        <h2>Skills</h2>
+
+        <div class="skills">
+
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>C Programming</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>Node.js</span>
+             <span>PYTHON</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="Projects" class="section">
+
+        <p class="section-number">04</p>
+
+        <h2>Projects</h2>
+
+        <div class="projects">
+
+            <div class="project">
+
+                <div class="project-number">
+                    01
+                </div>
+
+                <h3>Blood Donation System</h3>
+
+                <p>
+                    A web application designed to help users
+                    find blood donors based on blood group
+                    and location with emergency requests.
+                </p>
+
+                <span class="technology">
+                    HTML • CSS • JavaScript
+                </span>
+
+            </div>
+
+
+            <div class="project">
+
+                <div class="project-number">
+                    02
+                </div>
+
+                <h3>EV Charging Station Finder</h3>
+
+                <p>
+                    A web application that helps electric
+                    vehicle users find charging stations,tracks location for nearby stations, and provides information about the availability of charging points.
+                </p>
+
+                <span class="technology">
+                    HTML • CSS • JavaScript
+                </span>
+
+            </div>
+
+
+            <div class="project">
+
+                <div class="project-number">
+                    03
+                </div>
+
+                <h3>Food Fest Website</h3>
+
+                <p>
+                    A responsive event website created using
+                    HTML, CSS and JavaScript.
+                </p>
+
+                <span class="technology">
+                    HTML • CSS • JavaScript
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+
+        <p class="section-number">05</p>
+
+        <h2>Contact</h2>
+
+        <p class="contact-text">
+            Interested in connecting with me?
+            Send me a message.
+        </p>
+
+
+        <form id="contactForm">
+
+            <div class="form-row">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required>
+
+            </div>
+
+
+            <textarea
+                id="userMessage"
+                placeholder="Your Message"
+                rows="6"
+                required></textarea>
+
+
+            <button type="submit" class="primary-btn">
+                Send Message
+            </button>
+
+        </form>
+
+
+        <div class="github">
+
+            <p>Find me on GitHub</p>
+
+            <a
+                href="https://github.com/sujanapoojary-lab"
+                target="_blank">
+
+                github.com/sujanapoojary-lab
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Sujana Poojary
+        </p>
+
+        <p>
+            Personal Portfolio
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
